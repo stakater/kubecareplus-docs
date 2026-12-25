@@ -10,8 +10,8 @@ Service Type | Standard | Premium
 --- | --- | ---
 Coverage for response | Regular business hours (8x5) | 24x7x365
 Continuous platform monitoring | Yes | Yes
-Response times | See [Service Level Agreement](./service-levels.md) | See [Service Level Agreement](./service-levels.md)
-Support channels | Support portal | Support portal, shared Slack channel, and telephone for Severity 1
+Response times | See [Service Levels](./service-levels.md) | See [Service Levels](./service-levels.md)
+Support channels | Support portal | Support portal, shared Slack channel, and telephone for P1
 Ticket queue | Shared | Priority
 Named technical contact | No | Yes
 Quarterly service review | No | Yes

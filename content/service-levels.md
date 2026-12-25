@@ -20,27 +20,27 @@ The standard Support Plans do not include a guaranteed availability or uptime pe
 
 Severity | Definition
 --- | ---
-Severity 1 — Critical | A production cluster is unavailable, or a core platform component has failed, and no workaround exists.
-Severity 2 — High | A core platform component is degraded, or a production workload is materially affected, and a workaround may exist.
-Severity 3 — Medium | A fault or question with limited operational impact, including non-production environments.
-Severity 4 — Low | A request for information, advice, or a planned change with no operational impact.
+P1 – Critical | A production cluster is unavailable, or a core platform component has failed, and no workaround exists.
+P2 – High | A core platform component is degraded, or a production workload is materially affected, and a workaround may exist.
+P3 – Medium | A fault or question with limited operational impact, including non-production environments.
+P4 – Low | A request for information, advice, or a planned change with no operational impact.
 
-A request submitted without a severity level is handled as Severity 3.
+A request submitted without a severity level is handled as P3.
 
 Stakater and the Customer may agree to reclassify the severity of a request where the reported impact and the observed impact differ.
 
 ## Standard Response Times
 
-Response time is measured from the moment a request is received through a support channel listed in [Technical Support](./support.md), or from the moment an alert raised inside the Customer's cluster is received by Stakater, until a Stakater engineer begins work on it.
+Response time is measured from the moment a request is received through a support channel listed in [Support](./support.md), or from the moment an alert raised inside the Customer's cluster is received by Stakater, until a Stakater engineer begins work on it.
 
 Severity | Standard | Premium
 --- | --- | ---
-Severity 1 — Critical | 1 business hour | 1 hour
-Severity 2 — High | 12 business hours | 2 hours
-Severity 3 — Medium | 24 business hours | 4 hours
-Severity 4 — Low | 24 business hours | 1 business day
+P1 – Critical | 1 business hour | 1 hour
+P2 – High | 12 business hours | 2 hours
+P3 – Medium | 24 business hours | 4 hours
+P4 – Low | 24 business hours | 1 business day
 
-On the Standard plan, response times are counted in business hours as defined in [Regular Business Hours of Stakater](./support.md). On the Premium plan, response times are counted in calendar hours and apply at all times.
+On the Standard plan, response times are counted in business hours as defined in [Regular Business Hours](./support.md#regular-business-hours). On the Premium plan, response times are counted in calendar hours and apply at all times.
 
 Response outside regular business hours on the Standard plan, and any response time shorter than those above, are agreed in the Order.
 
@@ -57,7 +57,7 @@ Any penalty for failing to meet an agreed availability commitment is set out in 
 
 ## Reporting
 
-Stakater reports on incidents, their root causes, and the resulting actions in the monthly report described in [Composition of the Service](./the-service.md). For each Severity 1 incident, Stakater provides a root cause analysis and a post-incident report.
+Stakater reports on incidents, their root causes, and the resulting actions in the monthly report described in [The Service](./the-service.md). For each P1 incident, Stakater provides a root cause analysis and a post-incident report.
 
 ## Exclusions
 
