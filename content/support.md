@@ -19,7 +19,7 @@ Direct access to senior engineers | Limited | Yes
 Technical advice on cluster architecture and applications during regular business hours | Yes, billed separately | Yes, billed separately
 Audit by the Information Security Service (ISS) involving conference calls with the Customer's ISS specialists, discussing the system design and practices used, and evaluating results of the audit conducted by the Customer's ISS. | No | Yes, up to 5 h
 
-Response outside regular business hours on the Standard plan is not included in the standard plan and is agreed in the Order where the Customer requires it.
+Response outside regular business hours is not included on the Standard plan, and is agreed in the Order where the Customer requires it.
 
 ## Regular Business Hours
 

@@ -4,7 +4,7 @@ A. The cost of the Service is calculated per cluster. Each cluster included in t
 
 B. The reporting period for the Service is one calendar month.
 
-C. The cost of the Services provided in the reporting period is calculated in accordance with the rules and conditions specified in these [General Provisions](./general-provisions.md), as well as in the Order, in proportion to the number of months included in the reporting period.
+C. The cost of the Services provided in the reporting period is calculated in accordance with the rules and conditions specified in these [Terms of Service](./index.md), as well as in the Order, in proportion to the number of months included in the reporting period.
 
 D. The minimum term of the Service is twelve (12) months, as set out in [General Provisions](./general-provisions.md).
 

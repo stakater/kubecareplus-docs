@@ -1,6 +1,6 @@
 # Service Levels
 
-This SLA defines how the service level for KubeCare+ is expressed and measured.
+This document defines how the service level for KubeCare+ is expressed and measured.
 
 ## The Order Governs
 
