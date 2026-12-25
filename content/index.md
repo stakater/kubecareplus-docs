@@ -1,8 +1,8 @@
 # Offer
 
-`Version: 30 Jan 2023`
+`Version: 25 Dec 2026`
 
-In addition to the `Stakater App Agility Platform`, Stakater offers operational and maintenance support for existing OpenShift and Kubernetes (AKS, EKS, GKE, Rancher, etc.) clusters for flexible time periods. The Stakater Global SRE Team will be responsible for the operational efforts. Contact [`sales@stakater.com`](mailto:sales@stakater.com) for more info.
+In addition to the `Stakater App Agility Platform`, Stakater offers KubeCare+ — managed Day-2 operations for the core Kubernetes platform on clusters the Customer already runs. KubeCare+ is available on any Kubernetes distribution, including OpenShift, AKS, EKS, GKE, Rancher and upstream Kubernetes. The Stakater Global SRE Team is responsible for the operational effort. Contact [`sales@stakater.com`](mailto:sales@stakater.com) for more info.
 
 Here are the terms of the service:
 

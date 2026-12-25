@@ -1,134 +1,71 @@
 # Service Level Agreement (SLA)
 
-`Version: 29 Jan 2024`
+`Version: 25 Dec 2026`
 
-This SLA establishes conditions and a method for measuring the level of service at a given time, defines the guaranteed level of service, and sets out penalties for violating the guaranteed level of service.
+This SLA defines how the service level for KubeCare+ is expressed and measured.
 
-The level of service is measured based on monitoring data for individual cluster components grouped into availability types. Some availability types require enabling a special high availability mode of operation of components of the OpenShift cluster (elsewhere referred to as the High Availability mode, HA) to ensure a guaranteed level of service.
+## The Order Governs
 
-Specifications and operating conditions of components running in the High Availability mode:
+The service level that applies to a Customer is the one set out in that Customer's Order. Coverage, response times, and any availability commitment are agreed with the Customer and priced accordingly.
 
-* The component is run in two or more instances to preserve availability in the case of a failure of a single instance
-* Enabling this mode requires additional computing resources
-* If there is more than one control plane node in the cluster, the High Availability mode is activated for all components by default
-* The HA mode can be turned off for individual components, such as authentication and monitoring, to reduce the cost of computing resources. However, we cannot guarantee the Service Level (SL) for such subsystems.
-* Control Plane — the cluster core — is considered running in the HA mode if it has at least three instances
+This document defines the standard Support Plans and the way service levels are measured. Where the Order sets out something different, the Order prevails.
 
-## Availability Types
+## What Stakater Commits To
 
-To accurately identify types of degradations and the degree of their impact on the performance of services, we define several types of unavailability for which it is possible to set the parameters under the SLA.
+Under the standard Support Plans, Stakater commits to a response time: the time within which a qualified Stakater engineer begins work on a reported incident or request.
 
-### Synthetic Availability
+Response time is a commitment to begin work. It is not a commitment to resolve a given incident within a fixed period, because resolution time depends on the nature of the fault and on actions taken in the Customer's environment.
 
-Synthetic availability is the availability of running applications in the cluster and cluster components that are not related to the availability of the cluster's Control Plane.
+The standard Support Plans do not include a guaranteed availability or uptime percentage. The Customer owns the underlying infrastructure, the network, and the changes made to the environment, and retains the ability to make changes that Stakater neither controls nor approves. Where a Customer requires an availability commitment, it is scoped, agreed, and priced in the Order, and the definitions in [Availability Commitments](#availability-commitments) apply to it.
 
-The SLA for Synthetic Availability is valid only if these basic conditions are met:
+## Severity Levels
 
-* Cluster nodes continue to be available
-* There is network connectivity between nodes
-* The application continues to operate correctly
+Severity | Definition
+--- | ---
+Severity 1 — Critical | A production cluster is unavailable, or a core platform component has failed, and no workaround exists.
+Severity 2 — High | A core platform component is degraded, or a production workload is materially affected, and a workaround may exist.
+Severity 3 — Medium | A fault or question with limited operational impact, including non-production environments.
+Severity 4 — Low | A request for information, advice, or a planned change with no operational impact.
 
-At the same time, applications keep on running that meet the following conditions:
+A request submitted without a severity level is handled as Severity 3.
 
-* The application itself caches DNS data
-* The application can operate with no scheduler or autoscaler running as well as with no ability to add/edit service endpoints
-* No `kube-apiserver` availability is required for the application to operate
+Stakater and the Customer may agree to reclassify the severity of a request where the reported impact and the observed impact differ.
 
-This availability type does not require enabling the HA mode for components.
+## Standard Response Times
 
-### Router Availability
+Response time is measured from the moment a request is received through a support channel listed in [Technical Support](./technical-support.md), or from the moment an alert raised inside the Customer's cluster is received by Stakater, until a Stakater engineer begins work on it.
 
-Router availability is the availability of ingress router and its components - incoming HTTP requests are delivered to end applications.
-
-The router availability SLA does not cover the network availability that depends on the infrastructure.
-
-This availability type requires enabling the HA mode for components.
-
-### Node Group Availability
-
-In managed OpenShift, nodes are grouped together based on a purpose and managed as an integrated entity. All nodes in the group have the same metadata defined in the parameters of a `NodeGroup` resource based on labels, annotations, or taint fields. Such a group of nodes is called the Node Group.
-
-Node Group Availability indicates that each Node Group has at least `N-1` correctly functioning nodes, where `N` is the minimum number of nodes in NodeGroup as defined in the configuration.
-
-The Node Group Availability SLA does not apply to cases when a node fails due to improper operation of an application installed by the customer.
-
-This availability type does not require enabling the HA mode for components.
-
-### Control Plane Availability
-
-Control plane availability indicates that the deployment process in the cluster is working, and self-healing processes are running. It formulates the availability level of the main control OpenShift components:
-
-* `console`
-* `etcd`
-* `ingress`
-* `kube-apiserver`
-* `kube-controller-manager`
-* `kube-dns`
-* `kube-scheduler`
-* `oauth-server`
-* `openshift-apiserver`
-* `openshift-cluster-csi-drivers`
-* `openshift-cluster-node-tuning-operator`
-* `openshift-image-registry`
-* `openshift-kube-scheduler`
-* `openshift-multus`
-* `openshift-operator-lifecycle-manager`
-* `openshift-sdn`
-* `openshift-storage-operator`
-* other components that the API depends on, such as Vertical Pod Autoscaler's admission controller
-
-This availability type requires enabling the HA mode for components.
-
-### Monitoring and Autoscaling Availability
-
-Monitoring and autoscaling availability means that monitoring and autoscaling are operating correctly. It defines the Prometheus availability level and auto-scaling capabilities of components and data sources:
-
-* Prometheus
-* Vertical Pod Autoscaler
-* Horizontal Pod Autoscaler
-
-This availability type requires enabling the HA mode for components.
-
-### Extensions Availability
-
-Extensions availability means that additional Kubernetes components could be available. It sets out the availability level of components not directly involved in delivering applications to the runtime environment and their operation in the cluster, such as addons from Stakater listed on [Managed AddOns](https://docs.stakater.com/content/sre/addons/introduction.html).
-
-This availability type requires enabling the HA mode for components.
-
-### Common SLA Conditions for all Availability Types
-
-Availability types do not apply to situations of complete lack of network connectivity between nodes or total inaccessibility of the cluster infrastructure.
-
-The availability of each cluster component individually and of the availability type as a whole is determined by the best value obtained from multiple probing agents.
-
-## Guaranteed Level of Service
-
-Availability Type | Non-Prod | Prod
+Severity | Standard | Premium
 --- | --- | ---
-Synthetic | 99.0% | 99.5%
-Router | 99.0% | 99.5%
-Node Group | 99.0% | 99.5%
-Control Plane | 99.0% | 99.5%
-Monitoring and Autoscaling | 99.0% | 99.5%
-Extensions | 99.0% | 99.5%
+Severity 1 — Critical | 1 business hour | 1 hour
+Severity 2 — High | 12 business hours | 2 hours
+Severity 3 — Medium | 24 business hours | 4 hours
+Severity 4 — Low | 24 business hours | 1 business day
 
-## Penalties for Violating the Service Level
+On the Standard plan, response times are counted in business hours as defined in [Regular Business Hours of Stakater](./business-hours.md). On the Premium plan, response times are counted in calendar hours and apply at all times.
 
-Stakater shall pay the penalty at the Customer's request for violation of the SLA conditions. The amount of the penalty is determined as follows:
+Response outside regular business hours on the Standard plan, and any response time shorter than those above, are agreed in the Order.
 
-Penalty | Non-Prod | Prod
---- | --- | ---
-The maximum amount of penalty per month of service for violating the SLA | No more than 10% of the monthly cost of service | No more than 20% of the monthly cost of service
+## Availability Commitments
 
-Stakater shall not be considered to have violated the SLA and shall not be deemed liable if the service level cannot be guaranteed for reasons beyond Stakater's control.
-
-If the SLA is violated for multiple availability types for the same cluster simultaneously, only the highest penalty for the availability type shall be subject to payment.
-
-## Additional Sections
-
-The following sections also applies to this SLA:
+Where the Order includes an availability commitment, the following definitions apply to it:
 
 * [Excused Downtime](https://docs.stakater.com/kubestackplus/legal-documents/sla.html#6-excused-downtime)
 * [Monthly Uptime Percentage](https://docs.stakater.com/kubestackplus/legal-documents/sla.html#7-monthly-uptime-percentage)
 * [Limitations](https://docs.stakater.com/kubestackplus/legal-documents/sla.html#10-limitations)
 * [SLA Exclusions](https://docs.stakater.com/kubestackplus/legal-documents/sla.html#13-sla-exclusions)
+
+Any penalty for failing to meet an agreed availability commitment is set out in the Order.
+
+## Reporting
+
+Stakater reports on incidents, their root causes, and the resulting actions in the monthly report described in [Composition of the Service](./service-composition.md). For each Severity 1 incident, Stakater provides a root cause analysis and a post-incident report.
+
+## Exclusions
+
+The committed response times do not apply where:
+
+* The incident arises from a change made in the Customer's environment that was not agreed with Stakater.
+* The Customer's cluster is unreachable by the Stakater agents for reasons outside Stakater's control, including loss of network connectivity or inaccessibility of the underlying infrastructure.
+* The incident concerns the Customer's own applications rather than the core platform layer, unless application support has been agreed as an add-on.
+* The Customer has not provided the access or information required to begin work on the request.

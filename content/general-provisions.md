@@ -1,8 +1,12 @@
 # General Provisions
 
-`Version: 30 Jan 2023`
+`Version: 25 Dec 2026`
 
-These Terms of the Managed OpenShift Service (elsewhere referred to as the Terms of Service, Terms) define the essence and composition of the "Managed OpenShift" Service (elsewhere referred to as the Service) — a set of technical subscription-based services continuously rendered by Stakater.
+These Terms of the KubeCare+ Service (elsewhere referred to as the Terms of Service, Terms) define the essence and composition of the "KubeCare+" Service (elsewhere referred to as the Service) — a set of technical subscription-based services continuously rendered by Stakater.
+
+The Service is delivered on the Customer's existing Kubernetes clusters, on any distribution, and does not require the Customer to rebuild or migrate a cluster.
+
+The minimum term of the Service is twelve (12) months from the start date set out in the Order, unless the Order states otherwise.
 
 Stakater is entitled to amend the Terms of Service unilaterally by approving a new version of the Terms.
 
