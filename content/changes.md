@@ -1,6 +1,4 @@
-# Updating Clusters
-
-`Version: 25 Dec 2026`
+# Changes to Clusters
 
 A Kubernetes cluster and its components are constantly evolving, with functional and security issues being detected and fixed during operation. New features emerge regularly. Keeping the clusters in the Order on a supported version is part of the Service.
 
@@ -27,6 +25,6 @@ Major- or Minor-release | Non-business hours | For an additional fee | Included
 Patch-release | Regular business hours | Selecting a time window for updates isn't possible | Selecting a time window for updates is possible
 Patch-release | Non-business hours | For an additional fee | Included
 
-Where a planned update requires a Stakater engineer to act on the cluster directly, access is granted by the Customer for the duration of the change window and withdrawn when the window closes, as described in [Technical Support](./technical-support.md).
+Where a planned update requires a Stakater engineer to act on the cluster directly, access is granted by the Customer for the duration of the change window and withdrawn when the window closes, as described in [Technical Support](./support.md).
 
 A rollback plan is agreed with the Customer before a Major- or Minor-release update begins.

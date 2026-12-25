@@ -1,7 +1,5 @@
 # General Provisions
 
-`Version: 25 Dec 2026`
-
 These Terms of the KubeCare+ Service (elsewhere referred to as the Terms of Service, Terms) define the essence and composition of the "KubeCare+" Service (elsewhere referred to as the Service) — a set of technical subscription-based services continuously rendered by Stakater.
 
 The Service is delivered on the Customer's existing Kubernetes clusters, on any distribution, and does not require the Customer to rebuild or migrate a cluster.

@@ -1,15 +1,20 @@
-# Offer
+# KubeCare+ Terms of Service
 
-`Version: 25 Dec 2026`
+Effective date: **25 December 2026**
 
-In addition to the `Stakater App Agility Platform`, Stakater offers KubeCare+ — managed Day-2 operations for the core Kubernetes platform on clusters the Customer already runs. KubeCare+ is available on any Kubernetes distribution, including OpenShift, AKS, EKS, GKE, Rancher and upstream Kubernetes. The Stakater Global SRE Team is responsible for the operational effort. Contact [`sales@stakater.com`](mailto:sales@stakater.com) for more info.
+These documents are the Terms of Service for KubeCare+, Stakater's managed Day-2 operations service for the core Kubernetes platform. KubeCare+ runs on the Customer's existing clusters, on any Kubernetes distribution, including OpenShift, AKS, EKS, GKE, Rancher and upstream Kubernetes.
 
-Here are the terms of the service:
+They apply to every Customer with a current KubeCare+ Order, together with the Service Agreement and that Order. Where an Order sets out something different from these Terms, the Order prevails.
 
-1. [General Provisions](./general-provisions.md)
-1. [Composition of the Service](./service-composition.md)
-1. [Regular Business Hours of Stakater](./business-hours.md)
-1. [Technical Support](./technical-support.md)
-1. [Updating Clusters](./updating-clusters.md)
-1. [Service Level Agreement (SLA)](./sla.md)
-1. [Cost of the Service and Settlement Procedure](./cost.md)
+All documents listed below share the effective date above and are amended together, as described in [General Provisions](./general-provisions.md).
+
+## Contents
+
+1. [The Service](./the-service.md) — what is covered, what is included, and how the Service is delivered
+1. [Support](./support.md) — support plans, channels, business hours, and access to clusters
+1. [Service Levels](./service-levels.md) — severity levels, response times, and exclusions
+1. [Changes to Clusters](./changes.md) — update types, change windows, and rollback
+1. [Commercials](./commercials.md) — term, pricing, and settlement
+1. [General Provisions](./general-provisions.md) — amendment of these Terms, and liability
+
+For a quote or a question about scope, contact [`sales@stakater.com`](mailto:sales@stakater.com).

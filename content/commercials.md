@@ -1,6 +1,4 @@
-# Cost of the Service and Settlement Procedure
-
-`Version: 25 Dec 2026`
+# Commercials
 
 A. The cost of the Service is calculated per cluster. Each cluster included in the Order carries a cluster fee that includes a defined number of nodes, and a per-node fee for each node above that number. The fees, the included node count, and the Support Plan that applies are set out in the Order.
 

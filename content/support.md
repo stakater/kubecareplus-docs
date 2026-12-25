@@ -1,6 +1,4 @@
-# Technical Support
-
-`Version: 25 Dec 2026`
+# Support
 
 To create a support ticket, see [Stakater Support](https://support.stakater.com/index.html).
 
@@ -12,7 +10,7 @@ Service Type | Standard | Premium
 --- | --- | ---
 Coverage for response | Regular business hours (8x5) | 24x7x365
 Continuous platform monitoring | Yes | Yes
-Response times | See [Service Level Agreement](./sla.md) | See [Service Level Agreement](./sla.md)
+Response times | See [Service Level Agreement](./service-levels.md) | See [Service Level Agreement](./service-levels.md)
 Support channels | Support portal | Support portal, shared Slack channel, and telephone for Severity 1
 Ticket queue | Shared | Priority
 Named technical contact | No | Yes
@@ -22,6 +20,12 @@ Technical advice on cluster architecture and applications during regular busines
 Audit by the Information Security Service (ISS) involving conference calls with the Customer's ISS specialists, discussing the system design and practices used, and evaluating results of the audit conducted by the Customer's ISS. | No | Yes, up to 5 h
 
 Response outside regular business hours on the Standard plan is not included in the standard plan and is agreed in the Order where the Customer requires it.
+
+## Regular Business Hours
+
+Regular business hours of Stakater refers to 07:00 (7 AM) to 15:00 (3 PM) (UTC) Monday through Friday except on legal holidays of the country of residence for Stakater employees.
+
+Non-business hours of Stakater refers to all the time that is outside regular business hours.
 
 ## Access to Clusters
 
