@@ -12,15 +12,32 @@ theme:
     - content.code.copy
     - content.code.select
 
+# The Terms are one document in seven parts, ordered the way a customer reads
+# them: what this is, what the service is, how support works, what the service
+# levels are, how change happens, what it costs, and how the Terms themselves
+# are amended. Runbooks are operational material for engineers, not contract
+# terms, so they sit outside the Terms rather than inside them.
 nav:
-  - KubeCare+:
+  - Terms of Service:
       - index.md
+      - the-service.md
+      - support.md
+      - service-levels.md
+      - changes.md
+      - commercials.md
       - general-provisions.md
-      - service-composition.md
-      - business-hours.md
-      - technical-support.md
-      - updating-clusters.md
-      - Runbooks:
-          - upgrades.md
-      - sla.md
-      - cost.md
+  - Runbooks:
+      - upgrades.md
+
+# These Terms are referenced by URL from signed Orders, customer email and
+# sales material, so the old paths must keep resolving. use_directory_urls is
+# false, so these map .html to .html.
+plugins:
+  - redirects:
+      redirect_maps:
+        service-composition.md: the-service.md
+        technical-support.md: support.md
+        business-hours.md: support.md
+        sla.md: service-levels.md
+        updating-clusters.md: changes.md
+        cost.md: commercials.md
